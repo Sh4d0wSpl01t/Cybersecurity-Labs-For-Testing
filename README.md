@@ -44,8 +44,8 @@ All virtual machines and web applications in this repository are tested using a 
 This repository only contains safe download links for each testing machine. 
 Writeups locations is at:
 1. [ST-Command-Injection](https://sh4d0wspl01t.github.io/0xWriteups/cmd-injection.html)
-2. [Metasploitable-1](#)
-3. [Metasploitable-2](#)
+2. [Metasploitable-1](https://sh4d0wspl01t.github.io/0xWriteups/metasploitable-1.html)
+3. [Metasploitable-2](https://sh4d0wspl01t.github.io/0xWriteups/metasploitable-2.html)
 4. [Metasploitable-3](#)
 5. [Windows 7](#)
 6. [DVWA](#)
